@@ -50,7 +50,6 @@ The application fetches real-time data using the **GitHub REST API** and display
 
 ### Deployment
 - Vercel
-- 
 
 ## 📷 Project Preview
 <img width="1882" height="910" alt="image" src="https://github.com/user-attachments/assets/debf340d-9c1c-42df-84ce-8cd79d475512" />
