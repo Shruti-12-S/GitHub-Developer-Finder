@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GitHub Developer Finder</title>
+
+  <!-- GOOGLE FONT -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+  <div class="container">
+
+    <!-- HEADER -->
+    <div class="header">
+      <h1 class="title">GitHub Developer Finder</h1>
+      <button class="theme-btn" onclick="toggleTheme()">Toggle Theme</button>
+    </div>
+
+    <!-- SEARCH -->
+    <div class="search-box">
+      <input type="text" id="username" placeholder="Enter GitHub Username">
+      <button onclick="fetchGitHubUser()">Search Developer</button>
+    </div>
+
+    <!-- LOADER -->
+    <div class="loader" id="loader">
+      <div class="spinner"></div>
+      <p>Fetching Developer Data...</p>
+    </div>
+
+    <!-- ERROR -->
+    <div class="error" id="error"></div>
+
+    <!-- PROFILE -->
+    <div class="profile-container" id="profileContainer"></div>
+
+  </div>
+
+
+  <script src="script.js"></script>
+</body>
+
+</html>
